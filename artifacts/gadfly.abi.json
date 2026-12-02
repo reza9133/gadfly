@@ -1,0 +1,388 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "cancel_bounty": {
+      "params": [
+        [
+          "bounty_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "commit_report": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ],
+        [
+          "commitment_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "deposit_credit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": true
+    },
+    "finalize_bounty": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "get_accounting": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_available_credit": {
+      "params": [
+        [
+          "owner_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_bounty": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_bounty_bundle": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_bounty_count": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_brief_mirror": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_info": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_payout_plan": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_report": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ],
+        [
+          "index",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_standing": {
+      "params": [
+        [
+          "owner_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_transfer_count": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_triage_queue": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "list_bounties": {
+      "params": [
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "list_transfers": {
+      "params": [
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "mirror_brief": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ],
+        [
+          "brief_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "open_bounty": {
+      "params": [
+        [
+          "bounty_id",
+          "string"
+        ],
+        [
+          "title_text",
+          "string"
+        ],
+        [
+          "summary_text",
+          "string"
+        ],
+        [
+          "brief_url_text",
+          "string"
+        ],
+        [
+          "brief_hash_text",
+          "string"
+        ],
+        [
+          "brief_bytes",
+          "int"
+        ],
+        [
+          "unit_wei",
+          "int"
+        ],
+        [
+          "pool_wei",
+          "int"
+        ],
+        [
+          "bond_wei",
+          "int"
+        ],
+        [
+          "max_reports",
+          "int"
+        ],
+        [
+          "seal_by",
+          "int"
+        ],
+        [
+          "reveal_by",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "reveal_report": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ],
+        [
+          "index",
+          "int"
+        ],
+        [
+          "quote_text",
+          "string"
+        ],
+        [
+          "claim_text",
+          "string"
+        ],
+        [
+          "salt_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "triage_report": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ],
+        [
+          "index",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw_credit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw_report": {
+      "params": [
+        [
+          "publisher_text",
+          "string"
+        ],
+        [
+          "bounty_id",
+          "string"
+        ],
+        [
+          "index",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    }
+  }
+}

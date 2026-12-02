@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.gltest-artifacts/
+.venv/
+.env
+# Live-test accounts and run state (private keys!) must never be committed.
+.live/
+reports/*.json
+.gadfly.py.orig
