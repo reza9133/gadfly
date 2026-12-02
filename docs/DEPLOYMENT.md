@@ -7,8 +7,8 @@
 | Network | GenLayer Studionet (`https://studio.genlayer.com/api`, chain id `61999`) |
 | Contract | `contracts/gadfly.py`, version 1.0.0 |
 | GenVM runner | `v0.6.0-rc16` (header `# v0.4.0`) |
-| Deployed address | _not deployed yet: record it here after deploying_ |
-| Live end-to-end report | _not run yet: `reports/live-e2e-*.md` after the first run_ |
+| Deployed address | [`0x593dfe073Db1cB89503ee8Ab734B82E652Dc599A`](https://explorer-studio.genlayer.com/address/0x593dfe073Db1cB89503ee8Ab734B82E652Dc599A) |
+| Live end-to-end report | [`reports/live-e2e-20261202T161248Z.md`](../reports/live-e2e-20261202T161248Z.md) (146/146 checks passed) |
 
 ## Before you deploy
 
